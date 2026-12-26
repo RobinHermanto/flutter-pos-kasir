@@ -1,17 +1,19 @@
-# aplikasi_kasir
+# Flutter POS Cashier Application (`aplikasi_kasir`)
 
-A new Flutter project.
+A point-of-sale (POS) cashier mobile application built with Flutter and Dart (September 2026), validated through automated unit and widget testing.
 
-## Getting Started
+## Highlights
+- Cashier transaction and calculation workflow (`lib/kasir_logic.dart`)
+- White-box testing with automated unit tests
+- Black-box testing with automated widget tests
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter & Dart
+- Flutter Test Framework
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+```bash
+flutter pub get
+flutter run
+flutter test
+```
